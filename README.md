@@ -1,5 +1,24 @@
 # TinyMAC — Tiny AI Hardware Accelerator
 
+> ## Original student project: GF180MCU adaptation
+> This project was originally designed and developed by **the TinyMAC Team – DUTH (Alexandros Fragopoulos, Klimis Gkougkousis and GitHub user [@antonisdarlagiannis](https://github.com/antonisdarlagiannis))** as part of the Integrated Circuit Design
+> course at Democritus University of Thrace, Greece.
+>
+> The original design and intellectual contributions belong to the credited student authors.
+>
+> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
+> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
+>
+> The original student RTL has been preserved without functional modifications.
+>
+> **Original repository: [ArchBsc/tinymac](https://github.com/ArchBsc/tinymac)** (the students' original academic work). This repository is a
+> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
+>
+> GF180 operating frequency: **25 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+
+> **Required operating conditions:** Operating frequency 25 MHz (reduced from the original 50 MHz). strobe (ui_in[0]) is not synchronised: use single-step clocking or a strobe synchronous to clk, and set operands/opcode at least 2 clock cycles before the strobe. See OPERATING_CONDITIONS.md.
+
+
 A digital ASIC project developed for [Tiny Tapeout](https://tinytapeout.com/).
 
 ## Overview
