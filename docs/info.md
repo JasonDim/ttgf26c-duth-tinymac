@@ -1,6 +1,6 @@
 ## How it works
 
-TinyMAC is a signed 4-bit Multiply-Accumulate (MAC) accelerator designed in SystemVerilog for the SKY130A process.
+TinyMAC is a signed 4-bit Multiply-Accumulate (MAC) accelerator designed in SystemVerilog for the GF180MCU process (`gf180mcuD`, Tiny Tapeout TTGF26c).
 
 The circuit performs the following operation:
 
@@ -17,7 +17,7 @@ The circuit performs the following operation:
 | Accumulator range | -32768 to +32767 |
 | Arithmetic | Saturating |
 | Reset | Active-low, asynchronous |
-| Target clock frequency | 50 MHz |
+| Target clock frequency | 25 MHz (GF180MCU; all-corner timing closure) |
 
 ### Supported instructions
 

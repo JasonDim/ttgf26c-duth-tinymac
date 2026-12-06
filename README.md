@@ -55,16 +55,16 @@ Verification includes:
 | DRC | 0 violations |
 | LVS | Passed |
 
-The design was implemented using the SKY130A PDK in a single Tiny Tapeout tile, with a target clock frequency of 50 MHz.
+The design was originally implemented using the SKY130A PDK and has been migrated to GF180MCU (`gf180mcuD`, Tiny Tapeout shuttle TTGF26c), in a single Tiny Tapeout tile, with a target clock frequency of 25 MHz (reduced from 50 MHz so that timing closes at all GF180 corners).
 
 ### Physical Design Results
 
 | Parameter | Result |
 |---|---|
-| Technology | SKY130A (130 nm) |
+| Technology | GF180MCU (`gf180mcuD`, 180 nm), shuttle TTGF26c (originally SKY130A) |
 | Tiles | 1x1 |
-| Target Clock Frequency | 50 MHz |
-| Clock Period | 20 ns |
+| Target Clock Frequency | 25 MHz |
+| Clock Period | 40 ns |
 | Utilization | 23.634% |
 | Cell Count (excluding fill and tap cells) | 383 |
 | Flip-Flops | 17 |
@@ -85,7 +85,7 @@ All setup and hold timing checks passed. Max slew violations remain in the slow 
 - [Simulation Logs and Reports](results/)
 - [Tiny Tapeout Submission](results/submission/tt_submission.zip)
 - [Tiny Tapeout](https://tinytapeout.com/)
-- [Tiny Tapeout Verilog Template](https://github.com/TinyTapeout/ttsky-verilog-template)
+- [Tiny Tapeout GF180 Verilog Template](https://github.com/TinyTapeout/ttgf-verilog-template)
 - [License](LICENSE)
 
 ---

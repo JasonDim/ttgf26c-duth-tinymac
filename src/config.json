@@ -17,7 +17,7 @@
 
   "//": "CLOCK_PERIOD - Increase this in case you are getting setup time violations.",
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
-  "CLOCK_PERIOD": 20,
+  "CLOCK_PERIOD": 40,
 
   "//": "Hold slack margin - Increase them in case you are getting hold violations.",
   "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,
@@ -30,6 +30,13 @@
   "//": "If you need a custom clock configuration, read the following documentation first:",
   "//": "https://tinytapeout.com/faq/#how-can-i-map-an-additional-external-clock-to-one-of-the-gpios",
   "CLOCK_PORT": "clk",
+
+  "//": "Project-specific timing closure (all 9 GF180 corners incl. ss_125C_3v00): timing-driven synthesis,",
+  "//": "post-global-route timing repair and setup slack margins for the resizer (all STA corners).",
+  "SYNTH_STRATEGY": "DELAY 4",
+  "RUN_POST_GRT_RESIZER_TIMING": 1,
+  "PL_RESIZER_SETUP_SLACK_MARGIN": 3.0,
+  "GRT_RESIZER_SETUP_SLACK_MARGIN": 2.0,
 
   "//": "Configuration docs: https://librelane.readthedocs.io/en/latest/reference/configuration.html",
 
