@@ -1,23 +1,25 @@
-# TinyMAC — Tiny AI Hardware Accelerator
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg)
 
-> ## Original student project: GF180MCU adaptation
-> This project was originally designed and developed by **the TinyMAC Team – DUTH (Alexandros Fragopoulos, Klimis Gkougkousis and GitHub user [@antonisdarlagiannis](https://github.com/antonisdarlagiannis))** as part of the Integrated Circuit Design
-> course at Democritus University of Thrace, Greece.
->
-> The original design and intellectual contributions belong to the credited student authors.
->
-> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
-> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
->
-> The original student RTL has been preserved without functional modifications.
->
-> **Original repository: [ArchBsc/tinymac](https://github.com/ArchBsc/tinymac)** (the students' original academic work). This repository is a
-> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
->
-> GF180 operating frequency: **25 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+# TinyMAC — 4-bit signed MAC accelerator
 
-> **Required operating conditions:** Operating frequency 25 MHz (reduced from the original 50 MHz). strobe (ui_in[0]) is not synchronised: use single-step clocking or a strobe synchronous to clk, and set operands/opcode at least 2 clock cycles before the strobe. See OPERATING_CONDITIONS.md.
+4-bit signed MAC hardware accelerator
 
+- **Contributors:** TinyMAC Team – DUTH: Alexandros Fragopoulos ([@ArchBsc](https://github.com/ArchBsc)), Klimis Gkougkousis ([@klimisgof](https://github.com/klimisgof)), [@antonisdarlagiannis](https://github.com/antonisdarlagiannis)
+- **Top module:** `tt_um_archbsc_tinymac`
+- **Technology:** GF180MCU (`gf180mcuD`)
+- **Shuttle:** Tiny Tapeout TTGF26c
+- **Tiles:** 1x1
+- **Clock:** 25 MHz
+- **Documentation:** [docs/info.md](docs/info.md)
+- **3D viewer:** https://jasondim.github.io/ttgf26c-duth-tinymac/
+- **GF180 verification:** [verification/](verification/README.md)
+- **Original repository:** [ArchBsc/tinymac](https://github.com/ArchBsc/tinymac)
+
+> **Operating requirement:** `strobe` (`ui_in[0]`) is not synchronised. Use single-step clocking or a strobe synchronous to `clk`, and set operands/opcode at least 2 clock cycles before the strobe. See [OPERATING_CONDITIONS.md](OPERATING_CONDITIONS.md).
+
+*Historical note:* `docs/physical_design.md`, `docs/verification.md` and `results/` describe the original SKY130 implementation. The final GF180MCU results are in [verification/](verification/README.md).
+
+---
 
 A digital ASIC project developed for [Tiny Tapeout](https://tinytapeout.com/).
 
